@@ -1,8 +1,21 @@
+# Gradle / Android Studio
 *.iml
-.gradle
+.gradle/
 /local.properties
-/.idea/workspace.xml
-/.idea/libraries
-.DS_Store
+.idea/
 /build
 /captures
+*.apk
+*.aab
+
+# Eclipse / VS Code
+.project
+.classpath
+.settings/
+.vscode/
+
+# Diğer
+*.log
+.env
+.DS_Store
+Thumbs.db
